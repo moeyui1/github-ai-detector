@@ -1,0 +1,909 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>GitHub AI Radar</title><link>https://aiintrusion.dpdns.org</link><description>Daily AI involvement rankings for GitHub repositories</description><language>en</language><item><title>AI Radar Report — 2026-12-12</title><link>https://aiintrusion.dpdns.org/2026-12-12/</link><guid>https://aiintrusion.dpdns.org/2026-12-12/</guid><pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-12-12
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 89.8% | 89/100 | 97/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 76.4% | 89/100 | 88/100 | 43/157
+#3 | f/prompts.chat | 50.4% | 7/100 | 85/100 | 4/4
+#4 | thedotmack/claude-mem | 39.3% | 61/100 | 25/100 | 0/2
+#5 | public-apis/public-apis | 36.9% | 15/100 | 18/100 | 1/1
+#6 | mvanhorn/last30days-skill | 36.9% | 6/100 | 55/100 | 1/1
+#7 | hacksider/Deep-Live-Cam | 32.0% | 13/100 | 14/100 | 1/1
+#8 | OpenHands/OpenHands | 29.9% | 45/100 | 47/100 | 1/58
+#9 | AstrBotDevs/AstrBot | 26.2% | 1/100 | 18/100 | 54/64
+#10 | morluto/rea | 24.0% | 0/100 | 48/100 | 14/35
+#11 | obra/superpowers | 24.0% | 10/100 | 62/100 | 0/4
+#12 | ollama/ollama | 21.7% | 18/100 | 22/100 | 1/5
+#13 | nilbuild/developer-roadmap | 19.8% | 33/100 | 24/100 | 0/0
+#14 | openclaw/openclaw | 18.8% | 0/100 | 24/100 | 2/4
+#15 | LibreChat-AI/LibreChat | 18.0% | 9/100 | 12/100 | 126/128
+#16 | huggingface/transformers | 16.5% | 17/100 | 19/100 | 3/37
+#17 | mem0ai/mem0 | 16.2% | 11/100 | 12/100 | 6/26
+#18 | EbookFoundation/free-programming-books | 11.9% | 2/100 | 10/100 | 0/0
+#19 | torvalds/linux | 6.9% | 9/100 | 0/0 | 0/0
+#20 | rasbt/LLMs-from-scratch | 6.6% | 0/100 | 8/100 | 0/0
+#21 | usestrix/strix | 4.3% | 3/100 | 9/100 | 0/17
+#22 | freeCodeCamp/freeCodeCamp | 2.7% | 1/100 | 3/100 | 1/23
+#23 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+
+Average AII: 26.6%
+Total events analyzed: 4946</description></item><item><title>AI Radar Report — 2026-12-11</title><link>https://aiintrusion.dpdns.org/2026-12-11/</link><guid>https://aiintrusion.dpdns.org/2026-12-11/</guid><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-12-11
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 89.8% | 89/100 | 97/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 75.1% | 89/100 | 77/100 | 96/263
+#3 | thedotmack/claude-mem | 58.2% | 67/100 | 31/100 | 5/7
+#4 | f/prompts.chat | 42.0% | 6/100 | 84/100 | 8/13
+#5 | mvanhorn/last30days-skill | 33.3% | 6/100 | 57/100 | 2/3
+#6 | morluto/rea | 32.9% | 2/100 | 76/100 | 13/26
+#7 | ollama/ollama | 32.8% | 18/100 | 30/100 | 6/9
+#8 | hacksider/Deep-Live-Cam | 32.0% | 13/100 | 14/100 | 2/2
+#9 | public-apis/public-apis | 27.7% | 15/100 | 24/100 | 2/4
+#10 | AstrBotDevs/AstrBot | 26.8% | 1/100 | 17/100 | 49/55
+#11 | OpenHands/OpenHands | 26.0% | 39/100 | 41/100 | 2/116
+#12 | mem0ai/mem0 | 25.6% | 11/100 | 67/100 | 0/2
+#13 | obra/superpowers | 22.4% | 9/100 | 58/100 | 0/5
+#14 | nilbuild/developer-roadmap | 19.8% | 33/100 | 24/100 | 0/0
+#15 | LibreChat-AI/LibreChat | 17.6% | 11/100 | 11/100 | 186/196
+#16 | huggingface/transformers | 16.2% | 18/100 | 22/100 | 1/60
+#17 | EbookFoundation/free-programming-books | 12.5% | 2/100 | 12/100 | 0/0
+#18 | torvalds/linux | 10.4% | 14/100 | 0/0 | 0/0
+#19 | openclaw/openclaw | 9.3% | 0/100 | 16/100 | 0/2
+#20 | rasbt/LLMs-from-scratch | 5.2% | 0/100 | 8/100 | 0/4
+#21 | usestrix/strix | 4.8% | 4/100 | 9/100 | 0/19
+#22 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 2.4% | 1/100 | 5/100 | 0/8
+
+Average AII: 27.2%
+Total events analyzed: 5173</description></item><item><title>AI Radar Report — 2026-12-10</title><link>https://aiintrusion.dpdns.org/2026-12-10/</link><guid>https://aiintrusion.dpdns.org/2026-12-10/</guid><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-12-10
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 89.8% | 89/100 | 97/100 | 0/0
+#2 | thedotmack/claude-mem | 65.8% | 62/100 | 45/100 | 1/1
+#3 | Significant-Gravitas/AutoGPT | 61.4% | 91/100 | 51/100 | 64/175
+#4 | f/prompts.chat | 43.2% | 5/100 | 83/100 | 5/7
+#5 | mem0ai/mem0 | 39.1% | 11/100 | 70/100 | 6/9
+#6 | public-apis/public-apis | 36.2% | 15/100 | 19/100 | 2/2
+#7 | ollama/ollama | 36.2% | 15/100 | 34/100 | 6/7
+#8 | morluto/rea | 35.8% | 4/100 | 48/100 | 45/54
+#9 | hacksider/Deep-Live-Cam | 32.0% | 13/100 | 14/100 | 1/1
+#10 | mvanhorn/last30days-skill | 29.7% | 12/100 | 58/100 | 0/0
+#11 | OpenHands/OpenHands | 25.6% | 33/100 | 50/100 | 4/84
+#12 | AstrBotDevs/AstrBot | 24.7% | 1/100 | 9/100 | 80/90
+#13 | obra/superpowers | 24.5% | 9/100 | 57/100 | 9/72
+#14 | openclaw/openclaw | 24.4% | 0/100 | 21/100 | 8/10
+#15 | nilbuild/developer-roadmap | 19.8% | 33/100 | 24/100 | 0/0
+#16 | huggingface/transformers | 17.9% | 20/100 | 23/100 | 3/97
+#17 | LibreChat-AI/LibreChat | 17.7% | 0/100 | 3/100 | 137/145
+#18 | EbookFoundation/free-programming-books | 12.5% | 2/100 | 12/100 | 0/0
+#19 | rasbt/LLMs-from-scratch | 7.0% | 0/100 | 8/100 | 0/0
+#20 | usestrix/strix | 4.4% | 4/100 | 9/100 | 0/9
+#21 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+#22 | freeCodeCamp/freeCodeCamp | 2.2% | 1/100 | 4/100 | 0/11
+#23 | torvalds/linux | 2.1% | 3/100 | 0/0 | 0/0
+
+Average AII: 28.5%
+Total events analyzed: 5153</description></item><item><title>AI Radar Report — 2026-12-09</title><link>https://aiintrusion.dpdns.org/2026-12-09/</link><guid>https://aiintrusion.dpdns.org/2026-12-09/</guid><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-12-09
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 89.4% | 89/100 | 96/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 65.0% | 93/100 | 63/100 | 32/115
+#3 | thedotmack/claude-mem | 59.4% | 63/100 | 38/100 | 3/4
+#4 | mvanhorn/last30days-skill | 41.4% | 9/100 | 61/100 | 1/1
+#5 | hacksider/Deep-Live-Cam | 32.0% | 13/100 | 14/100 | 1/1
+#6 | f/prompts.chat | 30.4% | 4/100 | 82/100 | 1/9
+#7 | morluto/rea | 30.0% | 0/100 | 31/100 | 24/27
+#8 | mem0ai/mem0 | 28.2% | 11/100 | 76/100 | 0/1
+#9 | obra/superpowers | 26.8% | 9/100 | 74/100 | 0/10
+#10 | AstrBotDevs/AstrBot | 25.5% | 0/100 | 9/100 | 13/14
+#11 | nilbuild/developer-roadmap | 21.6% | 33/100 | 25/100 | 0/0
+#12 | LibreChat-AI/LibreChat | 21.5% | 1/100 | 4/100 | 114/115
+#13 | ollama/ollama | 20.6% | 11/100 | 35/100 | 1/6
+#14 | OpenHands/OpenHands | 20.4% | 25/100 | 45/100 | 0/81
+#15 | huggingface/transformers | 19.6% | 22/100 | 25/100 | 2/54
+#16 | public-apis/public-apis | 17.1% | 15/100 | 22/100 | 0/1
+#17 | EbookFoundation/free-programming-books | 11.5% | 1/100 | 16/100 | 0/0
+#18 | openclaw/openclaw | 7.4% | 1/100 | 17/100 | 0/1
+#19 | rasbt/LLMs-from-scratch | 7.3% | 0/100 | 9/100 | 0/0
+#20 | freeCodeCamp/freeCodeCamp | 6.3% | 1/100 | 2/100 | 2/7
+#21 | usestrix/strix | 4.6% | 4/100 | 10/100 | 0/5
+#22 | torvalds/linux | 3.5% | 5/100 | 0/0 | 0/0
+#23 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+
+Average AII: 25.8%
+Total events analyzed: 4831</description></item><item><title>AI Radar Report — 2026-12-08</title><link>https://aiintrusion.dpdns.org/2026-12-08/</link><guid>https://aiintrusion.dpdns.org/2026-12-08/</guid><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-12-08
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 88.8% | 88/100 | 96/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 68.6% | 93/100 | 68/100 | 78/245
+#3 | thedotmack/claude-mem | 50.7% | 57/100 | 33/100 | 7/13
+#4 | f/prompts.chat | 41.3% | 4/100 | 81/100 | 4/6
+#5 | openclaw/openclaw | 39.2% | 3/100 | 59/100 | 5/5
+#6 | hacksider/Deep-Live-Cam | 32.0% | 13/100 | 14/100 | 2/2
+#7 | morluto/rea | 31.5% | 0/100 | 41/100 | 68/75
+#8 | mem0ai/mem0 | 30.1% | 10/100 | 73/100 | 1/6
+#9 | obra/superpowers | 26.4% | 9/100 | 73/100 | 0/21
+#10 | AstrBotDevs/AstrBot | 25.8% | 0/100 | 10/100 | 78/82
+#11 | OpenHands/OpenHands | 24.2% | 27/100 | 60/100 | 2/106
+#12 | mvanhorn/last30days-skill | 23.8% | 9/100 | 62/100 | 0/1
+#13 | nilbuild/developer-roadmap | 22.2% | 33/100 | 28/100 | 0/0
+#14 | LibreChat-AI/LibreChat | 20.3% | 1/100 | 16/100 | 79/82
+#15 | public-apis/public-apis | 18.8% | 15/100 | 30/100 | 0/4
+#16 | huggingface/transformers | 17.5% | 22/100 | 18/100 | 2/76
+#17 | ollama/ollama | 16.4% | 9/100 | 23/100 | 1/6
+#18 | EbookFoundation/free-programming-books | 8.6% | 1/100 | 14/100 | 0/1
+#19 | rasbt/LLMs-from-scratch | 7.3% | 0/100 | 9/100 | 0/0
+#20 | usestrix/strix | 4.6% | 4/100 | 10/100 | 0/12
+#21 | torvalds/linux | 3.5% | 5/100 | 0/0 | 0/0
+#22 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 1.9% | 1/100 | 2/100 | 0/12
+
+Average AII: 26.4%
+Total events analyzed: 5134</description></item><item><title>AI Radar Report — 2026-12-07</title><link>https://aiintrusion.dpdns.org/2026-12-07/</link><guid>https://aiintrusion.dpdns.org/2026-12-07/</guid><pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-12-07
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 87.0% | 85/100 | 96/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 71.5% | 93/100 | 63/100 | 63/176
+#3 | thedotmack/claude-mem | 50.4% | 46/100 | 27/100 | 9/10
+#4 | f/prompts.chat | 41.3% | 4/100 | 81/100 | 2/3
+#5 | mem0ai/mem0 | 40.3% | 10/100 | 75/100 | 2/3
+#6 | morluto/rea | 34.5% | 0/100 | 38/100 | 37/39
+#7 | ollama/ollama | 32.4% | 5/100 | 28/100 | 3/3
+#8 | hacksider/Deep-Live-Cam | 32.0% | 13/100 | 14/100 | 2/2
+#9 | mvanhorn/last30days-skill | 28.5% | 9/100 | 59/100 | 0/0
+#10 | AstrBotDevs/AstrBot | 27.1% | 0/100 | 14/100 | 47/50
+#11 | obra/superpowers | 26.6% | 9/100 | 74/100 | 0/3
+#12 | LibreChat-AI/LibreChat | 22.5% | 1/100 | 21/100 | 160/182
+#13 | nilbuild/developer-roadmap | 22.2% | 33/100 | 28/100 | 0/0
+#14 | huggingface/transformers | 19.8% | 23/100 | 22/100 | 1/17
+#15 | openclaw/openclaw | 19.3% | 0/100 | 34/100 | 2/5
+#16 | OpenHands/OpenHands | 19.1% | 23/100 | 42/100 | 5/103
+#17 | public-apis/public-apis | 15.7% | 15/100 | 20/100 | 0/1
+#18 | EbookFoundation/free-programming-books | 10.6% | 1/100 | 14/100 | 0/0
+#19 | rasbt/LLMs-from-scratch | 7.3% | 0/100 | 9/100 | 0/0
+#20 | usestrix/strix | 4.4% | 4/100 | 9/100 | 0/14
+#21 | torvalds/linux | 3.5% | 5/100 | 0/0 | 0/0
+#22 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 2.1% | 1/100 | 1/100 | 0/0
+
+Average AII: 27.0%
+Total events analyzed: 4990</description></item><item><title>AI Radar Report — 2026-12-06</title><link>https://aiintrusion.dpdns.org/2026-12-06/</link><guid>https://aiintrusion.dpdns.org/2026-12-06/</guid><pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-12-06
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 85.8% | 83/100 | 96/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 75.1% | 93/100 | 70/100 | 53/121
+#3 | mvanhorn/last30days-skill | 41.4% | 9/100 | 60/100 | 1/1
+#4 | f/prompts.chat | 41.3% | 4/100 | 81/100 | 2/3
+#5 | thedotmack/claude-mem | 41.3% | 46/100 | 23/100 | 1/2
+#6 | mem0ai/mem0 | 32.5% | 10/100 | 76/100 | 1/4
+#7 | hacksider/Deep-Live-Cam | 32.0% | 13/100 | 14/100 | 2/2
+#8 | AstrBotDevs/AstrBot | 26.8% | 0/100 | 17/100 | 37/42
+#9 | obra/superpowers | 26.6% | 9/100 | 74/100 | 0/1
+#10 | morluto/rea | 26.1% | 0/100 | 37/100 | 41/69
+#11 | ollama/ollama | 23.3% | 5/100 | 25/100 | 3/5
+#12 | public-apis/public-apis | 22.8% | 15/100 | 20/100 | 1/3
+#13 | nilbuild/developer-roadmap | 22.2% | 33/100 | 29/100 | 0/0
+#14 | openclaw/openclaw | 18.9% | 0/100 | 4/100 | 3/4
+#15 | huggingface/transformers | 18.9% | 23/100 | 18/100 | 1/16
+#16 | OpenHands/OpenHands | 18.3% | 23/100 | 45/100 | 5/28
+#17 | EbookFoundation/free-programming-books | 11.3% | 3/100 | 12/100 | 0/0
+#18 | jingyaogong/minimind | 7.4% | 2/100 | 6/100 | 0/0
+#19 | torvalds/linux | 6.6% | 9/100 | 0/0 | 0/0
+#20 | rasbt/LLMs-from-scratch | 5.9% | 0/100 | 9/100 | 0/2
+#21 | freeCodeCamp/freeCodeCamp | 4.8% | 1/100 | 1/100 | 1/5
+#22 | usestrix/strix | 4.4% | 4/100 | 9/100 | 0/8
+#23 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+
+Average AII: 25.9%
+Total events analyzed: 4695</description></item><item><title>AI Radar Report — 2026-12-05</title><link>https://aiintrusion.dpdns.org/2026-12-05/</link><guid>https://aiintrusion.dpdns.org/2026-12-05/</guid><pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-12-05
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 84.5% | 81/100 | 96/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 72.8% | 93/100 | 71/100 | 50/122
+#3 | thedotmack/claude-mem | 49.3% | 46/100 | 17/100 | 1/1
+#4 | f/prompts.chat | 43.0% | 4/100 | 81/100 | 3/4
+#5 | hacksider/Deep-Live-Cam | 30.0% | 13/100 | 14/100 | 17/19
+#6 | mvanhorn/last30days-skill | 29.6% | 9/100 | 62/100 | 0/0
+#7 | morluto/rea | 29.2% | 2/100 | 44/100 | 16/24
+#8 | mem0ai/mem0 | 28.5% | 10/100 | 79/100 | 0/2
+#9 | AstrBotDevs/AstrBot | 27.0% | 0/100 | 15/100 | 29/31
+#10 | obra/superpowers | 26.6% | 9/100 | 74/100 | 0/2
+#11 | public-apis/public-apis | 22.5% | 14/100 | 29/100 | 0/0
+#12 | nilbuild/developer-roadmap | 22.2% | 33/100 | 29/100 | 0/0
+#13 | openclaw/openclaw | 20.0% | 0/100 | 13/100 | 2/3
+#14 | OpenHands/OpenHands | 18.6% | 24/100 | 56/100 | 1/37
+#15 | huggingface/transformers | 17.6% | 23/100 | 16/100 | 1/39
+#16 | ollama/ollama | 15.7% | 5/100 | 23/100 | 1/4
+#17 | EbookFoundation/free-programming-books | 11.3% | 3/100 | 13/100 | 0/0
+#18 | jingyaogong/minimind | 7.7% | 2/100 | 7/100 | 0/0
+#19 | rasbt/LLMs-from-scratch | 5.9% | 0/100 | 8/100 | 0/2
+#20 | torvalds/linux | 5.2% | 7/100 | 0/0 | 0/0
+#21 | usestrix/strix | 4.4% | 4/100 | 9/100 | 0/17
+#22 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 1.8% | 1/100 | 1/100 | 0/3
+
+Average AII: 25.0%
+Total events analyzed: 4689</description></item><item><title>AI Radar Report — 2026-12-04</title><link>https://aiintrusion.dpdns.org/2026-12-04/</link><guid>https://aiintrusion.dpdns.org/2026-12-04/</guid><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-12-04
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 78.6% | 76/100 | 90/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 69.2% | 93/100 | 65/100 | 44/118
+#3 | mem0ai/mem0 | 47.2% | 10/100 | 77/100 | 1/1
+#4 | f/prompts.chat | 38.2% | 4/100 | 81/100 | 2/4
+#5 | thedotmack/claude-mem | 36.6% | 46/100 | 17/100 | 0/0
+#6 | morluto/rea | 34.8% | 3/100 | 41/100 | 37/38
+#7 | obra/superpowers | 32.8% | 9/100 | 73/100 | 0/0
+#8 | ollama/ollama | 29.7% | 5/100 | 20/100 | 2/2
+#9 | mvanhorn/last30days-skill | 29.6% | 9/100 | 62/100 | 0/0
+#10 | LibreChat-AI/LibreChat | 25.9% | 5/100 | 29/100 | 41/43
+#11 | OpenHands/OpenHands | 23.6% | 23/100 | 65/100 | 4/12
+#12 | nilbuild/developer-roadmap | 22.1% | 34/100 | 29/100 | 0/0
+#13 | openclaw/openclaw | 22.0% | 0/100 | 10/100 | 6/7
+#14 | AstrBotDevs/AstrBot | 22.0% | 0/100 | 12/100 | 12/17
+#15 | public-apis/public-apis | 20.4% | 17/100 | 32/100 | 0/1
+#16 | huggingface/transformers | 20.1% | 24/100 | 26/100 | 0/17
+#17 | torvalds/linux | 14.3% | 20/100 | 0/0 | 0/0
+#18 | EbookFoundation/free-programming-books | 10.9% | 3/100 | 12/100 | 0/0
+#19 | jingyaogong/minimind | 8.0% | 2/100 | 8/100 | 0/0
+#20 | rasbt/LLMs-from-scratch | 7.2% | 0/100 | 7/100 | 0/0
+#21 | usestrix/strix | 4.7% | 4/100 | 10/100 | 0/11
+#22 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 1.6% | 1/100 | 0/100 | 0/1
+
+Average AII: 26.2%
+Total events analyzed: 4651</description></item><item><title>AI Radar Report — 2026-12-03</title><link>https://aiintrusion.dpdns.org/2026-12-03/</link><guid>https://aiintrusion.dpdns.org/2026-12-03/</guid><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-12-03
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 77.3% | 75/100 | 88/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 71.2% | 93/100 | 68/100 | 79/195
+#3 | f/prompts.chat | 43.2% | 4/100 | 81/100 | 3/4
+#4 | morluto/rea | 40.1% | 1/100 | 67/100 | 65/67
+#5 | mvanhorn/last30days-skill | 30.9% | 9/100 | 66/100 | 0/0
+#6 | thedotmack/claude-mem | 29.0% | 46/100 | 16/100 | 0/2
+#7 | mem0ai/mem0 | 28.2% | 10/100 | 78/100 | 0/1
+#8 | obra/superpowers | 26.3% | 9/100 | 73/100 | 0/5
+#9 | AstrBotDevs/AstrBot | 25.6% | 0/100 | 13/100 | 43/47
+#10 | openclaw/openclaw | 24.6% | 0/100 | 8/100 | 4/4
+#11 | nilbuild/developer-roadmap | 22.1% | 34/100 | 29/100 | 0/0
+#12 | LibreChat-AI/LibreChat | 20.0% | 5/100 | 3/100 | 77/95
+#13 | OpenHands/OpenHands | 19.6% | 23/100 | 61/100 | 1/76
+#14 | ollama/ollama | 19.5% | 5/100 | 18/100 | 1/2
+#15 | huggingface/transformers | 19.2% | 24/100 | 21/100 | 1/92
+#16 | public-apis/public-apis | 19.1% | 17/100 | 25/100 | 0/22
+#17 | torvalds/linux | 14.3% | 20/100 | 0/0 | 0/0
+#18 | EbookFoundation/free-programming-books | 9.2% | 3/100 | 12/100 | 0/3
+#19 | jingyaogong/minimind | 8.1% | 2/100 | 8/100 | 0/0
+#20 | rasbt/LLMs-from-scratch | 7.2% | 0/100 | 7/100 | 0/0
+#21 | freeCodeCamp/freeCodeCamp | 6.8% | 1/100 | 0/100 | 1/3
+#22 | usestrix/strix | 4.9% | 4/100 | 11/100 | 0/82
+#23 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+
+Average AII: 24.7%
+Total events analyzed: 5079</description></item><item><title>AI Radar Report — 2026-12-02</title><link>https://aiintrusion.dpdns.org/2026-12-02/</link><guid>https://aiintrusion.dpdns.org/2026-12-02/</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-12-02
+Repos analyzed: 24
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 75.1% | 74/100 | 83/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 68.3% | 93/100 | 62/100 | 78/185
+#3 | thedotmack/claude-mem | 48.4% | 51/100 | 22/100 | 6/8
+#4 | f/prompts.chat | 48.2% | 4/100 | 81/100 | 4/4
+#5 | mvanhorn/last30days-skill | 44.2% | 9/100 | 71/100 | 1/1
+#6 | morluto/rea | 38.0% | 0/100 | 62/100 | 41/44
+#7 | LibreChat-AI/LibreChat | 36.7% | 36/100 | 1/100 | 142/165
+#8 | obra/superpowers | 33.9% | 9/100 | 76/100 | 0/0
+#9 | ollama/ollama | 27.5% | 3/100 | 24/100 | 6/7
+#10 | mem0ai/mem0 | 27.4% | 10/100 | 75/100 | 0/1
+#11 | AstrBotDevs/AstrBot | 26.2% | 0/100 | 11/100 | 102/108
+#12 | Kong/kong | 22.8% | 0/100 | 6/100 | 5/5
+#13 | huggingface/transformers | 21.7% | 23/100 | 28/100 | 3/102
+#14 | OpenHands/OpenHands | 20.5% | 34/100 | 39/100 | 1/62
+#15 | EbookFoundation/free-programming-books | 20.5% | 3/100 | 18/100 | 1/2
+#16 | nilbuild/developer-roadmap | 19.3% | 31/100 | 26/100 | 0/0
+#17 | public-apis/public-apis | 18.1% | 12/100 | 23/100 | 1/7
+#18 | openclaw/openclaw | 14.8% | 0/100 | 8/100 | 1/2
+#19 | jingyaogong/minimind | 9.4% | 2/100 | 12/100 | 0/0
+#20 | rasbt/LLMs-from-scratch | 7.0% | 0/100 | 7/100 | 0/0
+#21 | usestrix/strix | 5.6% | 4/100 | 13/100 | 1/69
+#22 | torvalds/linux | 5.5% | 7/100 | 0/0 | 0/0
+#23 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+#24 | freeCodeCamp/freeCodeCamp | 1.6% | 1/100 | 0/100 | 0/6
+
+Average AII: 26.8%
+Total events analyzed: 5357</description></item><item><title>AI Radar Report — 2026-12-01</title><link>https://aiintrusion.dpdns.org/2026-12-01/</link><guid>https://aiintrusion.dpdns.org/2026-12-01/</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-12-01
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 75.1% | 74/100 | 83/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 72.3% | 89/100 | 69/100 | 92/243
+#3 | morluto/rea | 48.6% | 7/100 | 84/100 | 125/130
+#4 | thedotmack/claude-mem | 46.5% | 53/100 | 13/100 | 14/19
+#5 | f/prompts.chat | 45.6% | 4/100 | 80/100 | 8/9
+#6 | mem0ai/mem0 | 44.1% | 10/100 | 65/100 | 1/1
+#7 | mvanhorn/last30days-skill | 37.3% | 19/100 | 73/100 | 0/0
+#8 | AstrBotDevs/AstrBot | 27.4% | 0/100 | 21/100 | 105/128
+#9 | obra/superpowers | 26.9% | 9/100 | 75/100 | 0/3
+#10 | OpenHands/OpenHands | 23.2% | 38/100 | 38/100 | 0/64
+#11 | Kong/kong | 22.8% | 0/100 | 6/100 | 5/5
+#12 | ollama/ollama | 20.2% | 2/100 | 25/100 | 1/2
+#13 | huggingface/transformers | 17.7% | 24/100 | 16/100 | 1/98
+#14 | public-apis/public-apis | 16.8% | 12/100 | 29/100 | 0/22
+#15 | nilbuild/developer-roadmap | 16.7% | 26/100 | 24/100 | 0/0
+#16 | openclaw/openclaw | 14.7% | 0/100 | 21/100 | 1/3
+#17 | jingyaogong/minimind | 10.0% | 2/100 | 13/100 | 0/0
+#18 | EbookFoundation/free-programming-books | 9.8% | 3/100 | 16/100 | 0/2
+#19 | rasbt/LLMs-from-scratch | 7.0% | 0/100 | 7/100 | 0/0
+#20 | torvalds/linux | 5.5% | 7/100 | 0/0 | 0/0
+#21 | usestrix/strix | 4.7% | 4/100 | 11/100 | 0/22
+#22 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 1.2% | 0/100 | 0/100 | 0/10
+
+Average AII: 25.9%
+Total events analyzed: 5140</description></item><item><title>AI Radar Report — 2026-11-30</title><link>https://aiintrusion.dpdns.org/2026-11-30/</link><guid>https://aiintrusion.dpdns.org/2026-11-30/</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-30
+Repos analyzed: 24
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 74.5% | 73/100 | 83/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 70.7% | 89/100 | 72/100 | 78/248
+#3 | morluto/rea | 50.0% | 9/100 | 87/100 | 250/256
+#4 | thedotmack/claude-mem | 49.7% | 64/100 | 26/100 | 5/12
+#5 | f/prompts.chat | 48.1% | 4/100 | 81/100 | 5/5
+#6 | openclaw/openclaw | 35.1% | 40/100 | 17/100 | 0/0
+#7 | mvanhorn/last30days-skill | 28.7% | 18/100 | 49/100 | 0/0
+#8 | AstrBotDevs/AstrBot | 28.7% | 0/100 | 13/100 | 39/39
+#9 | obra/superpowers | 27.3% | 9/100 | 74/100 | 2/65
+#10 | huggingface/transformers | 24.6% | 23/100 | 41/100 | 0/18
+#11 | mem0ai/mem0 | 24.6% | 10/100 | 64/100 | 0/1
+#12 | Kong/kong | 22.4% | 0/100 | 5/100 | 5/5
+#13 | OpenHands/OpenHands | 21.1% | 36/100 | 40/100 | 1/100
+#14 | ollama/ollama | 17.7% | 2/100 | 17/100 | 1/2
+#15 | nilbuild/developer-roadmap | 16.2% | 25/100 | 23/100 | 0/0
+#16 | public-apis/public-apis | 15.4% | 12/100 | 14/100 | 3/25
+#17 | EbookFoundation/free-programming-books | 14.2% | 4/100 | 17/100 | 0/0
+#18 | jingyaogong/minimind | 10.2% | 2/100 | 14/100 | 0/0
+#19 | rasbt/LLMs-from-scratch | 6.3% | 0/100 | 5/100 | 0/0
+#20 | usestrix/strix | 5.9% | 4/100 | 12/100 | 0/10
+#21 | explosion/spaCy | 5.9% | 1/100 | 8/100 | 0/0
+#22 | torvalds/linux | 4.5% | 6/100 | 0/0 | 0/0
+#23 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+#24 | freeCodeCamp/freeCodeCamp | 1.4% | 0/100 | 0/100 | 0/0
+
+Average AII: 25.2%
+Total events analyzed: 5365</description></item><item><title>AI Radar Report — 2026-11-29</title><link>https://aiintrusion.dpdns.org/2026-11-29/</link><guid>https://aiintrusion.dpdns.org/2026-11-29/</guid><pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-29
+Repos analyzed: 24
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 73.2% | 72/100 | 81/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 72.8% | 89/100 | 70/100 | 69/166
+#3 | f/prompts.chat | 49.5% | 4/100 | 81/100 | 2/2
+#4 | morluto/rea | 46.8% | 7/100 | 80/100 | 290/304
+#5 | thedotmack/claude-mem | 42.2% | 50/100 | 27/100 | 0/0
+#6 | AstrBotDevs/AstrBot | 26.6% | 0/100 | 11/100 | 25/27
+#7 | ollama/ollama | 26.3% | 2/100 | 12/100 | 1/1
+#8 | mvanhorn/last30days-skill | 25.5% | 18/100 | 56/100 | 0/1
+#9 | OpenHands/OpenHands | 24.8% | 35/100 | 50/100 | 0/17
+#10 | mem0ai/mem0 | 23.9% | 10/100 | 61/100 | 0/6
+#11 | huggingface/transformers | 23.7% | 24/100 | 36/100 | 0/49
+#12 | Kong/kong | 22.4% | 0/100 | 5/100 | 5/5
+#13 | jingyaogong/minimind | 18.2% | 2/100 | 14/100 | 1/2
+#14 | codecrafters-io/build-your-own-x | 17.6% | 19/100 | 23/100 | 0/1
+#15 | nilbuild/developer-roadmap | 16.0% | 25/100 | 23/100 | 0/0
+#16 | public-apis/public-apis | 15.6% | 13/100 | 17/100 | 1/12
+#17 | EbookFoundation/free-programming-books | 14.8% | 4/100 | 19/100 | 0/0
+#18 | openclaw/openclaw | 9.4% | 0/100 | 12/100 | 0/0
+#19 | rasbt/LLMs-from-scratch | 6.3% | 0/100 | 5/100 | 0/0
+#20 | usestrix/strix | 5.9% | 4/100 | 12/100 | 0/86
+#21 | explosion/spaCy | 5.9% | 1/100 | 8/100 | 0/0
+#22 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+#23 | torvalds/linux | 2.1% | 3/100 | 0/0 | 0/0
+#24 | freeCodeCamp/freeCodeCamp | 1.4% | 0/100 | 0/100 | 0/0
+
+Average AII: 23.9%
+Total events analyzed: 5258</description></item><item><title>AI Radar Report — 2026-11-28</title><link>https://aiintrusion.dpdns.org/2026-11-28/</link><guid>https://aiintrusion.dpdns.org/2026-11-28/</guid><pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-28
+Repos analyzed: 24
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 73.2% | 72/100 | 81/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 57.9% | 89/100 | 48/100 | 72/147
+#3 | f/prompts.chat | 49.5% | 4/100 | 81/100 | 2/2
+#4 | morluto/rea | 48.1% | 4/100 | 89/100 | 158/168
+#5 | thedotmack/claude-mem | 45.9% | 50/100 | 29/100 | 3/5
+#6 | mvanhorn/last30days-skill | 32.4% | 15/100 | 62/100 | 0/0
+#7 | AstrBotDevs/AstrBot | 27.1% | 0/100 | 8/100 | 69/72
+#8 | OpenHands/OpenHands | 24.9% | 37/100 | 50/100 | 0/76
+#9 | huggingface/transformers | 23.8% | 25/100 | 33/100 | 2/66
+#10 | mem0ai/mem0 | 23.5% | 10/100 | 60/100 | 0/1
+#11 | Kong/kong | 22.4% | 0/100 | 5/100 | 5/5
+#12 | openclaw/openclaw | 20.5% | 0/100 | 21/100 | 1/2
+#13 | codecrafters-io/build-your-own-x | 17.6% | 19/100 | 23/100 | 0/1
+#14 | nilbuild/developer-roadmap | 15.8% | 25/100 | 23/100 | 0/0
+#15 | ollama/ollama | 14.5% | 2/100 | 17/100 | 1/3
+#16 | EbookFoundation/free-programming-books | 14.5% | 4/100 | 19/100 | 0/0
+#17 | public-apis/public-apis | 13.6% | 13/100 | 15/100 | 0/11
+#18 | jingyaogong/minimind | 10.5% | 2/100 | 15/100 | 0/0
+#19 | usestrix/strix | 7.3% | 4/100 | 13/100 | 1/28
+#20 | rasbt/LLMs-from-scratch | 6.3% | 0/100 | 5/100 | 0/0
+#21 | explosion/spaCy | 5.9% | 1/100 | 8/100 | 0/0
+#22 | torvalds/linux | 3.5% | 5/100 | 0/0 | 0/0
+#23 | moeyui1/github-ai-detector | 2.7% | 1/63 | 0/16 | 0/0
+#24 | freeCodeCamp/freeCodeCamp | 1.1% | 0/100 | 0/100 | 0/1
+
+Average AII: 23.4%
+Total events analyzed: 5167</description></item><item><title>AI Radar Report — 2026-11-27</title><link>https://aiintrusion.dpdns.org/2026-11-27/</link><guid>https://aiintrusion.dpdns.org/2026-11-27/</guid><pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-27
+Repos analyzed: 24
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 72.4% | 72/100 | 80/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 54.2% | 89/100 | 44/100 | 45/131
+#3 | morluto/rea | 50.5% | 18/100 | 79/100 | 112/123
+#4 | thedotmack/claude-mem | 47.3% | 50/100 | 34/100 | 5/8
+#5 | f/prompts.chat | 47.0% | 0/100 | 80/100 | 1/1
+#6 | mvanhorn/last30days-skill | 33.0% | 15/100 | 61/100 | 0/0
+#7 | ollama/ollama | 29.0% | 2/100 | 20/100 | 1/1
+#8 | AstrBotDevs/AstrBot | 26.6% | 0/100 | 7/100 | 51/54
+#9 | OpenHands/OpenHands | 23.7% | 37/100 | 47/100 | 0/21
+#10 | mem0ai/mem0 | 23.5% | 10/100 | 60/100 | 0/1
+#11 | huggingface/transformers | 23.3% | 29/100 | 27/100 | 0/78
+#12 | Kong/kong | 22.5% | 0/100 | 5/100 | 5/5
+#13 | public-apis/public-apis | 19.9% | 15/100 | 20/100 | 0/0
+#14 | openclaw/openclaw | 18.0% | 0/100 | 14/100 | 3/6
+#15 | codecrafters-io/build-your-own-x | 17.7% | 19/100 | 24/100 | 0/1
+#16 | EbookFoundation/free-programming-books | 11.8% | 4/100 | 19/100 | 0/1
+#17 | nilbuild/developer-roadmap | 11.1% | 20/100 | 17/100 | 0/0
+#18 | jingyaogong/minimind | 10.5% | 2/100 | 15/100 | 0/0
+#19 | usestrix/strix | 7.6% | 4/100 | 13/100 | 1/35
+#20 | torvalds/linux | 6.3% | 9/100 | 0/0 | 0/0
+#21 | rasbt/LLMs-from-scratch | 6.3% | 0/100 | 5/100 | 0/0
+#22 | explosion/spaCy | 5.9% | 1/100 | 8/100 | 0/0
+#23 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#24 | freeCodeCamp/freeCodeCamp | 1.2% | 0/100 | 0/100 | 0/4
+
+Average AII: 23.8%
+Total events analyzed: 5048</description></item><item><title>AI Radar Report — 2026-11-26</title><link>https://aiintrusion.dpdns.org/2026-11-26/</link><guid>https://aiintrusion.dpdns.org/2026-11-26/</guid><pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-26
+Repos analyzed: 24
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 72.4% | 72/100 | 80/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 59.6% | 89/100 | 47/100 | 32/91
+#3 | thedotmack/claude-mem | 51.3% | 52/100 | 30/100 | 15/18
+#4 | f/prompts.chat | 48.7% | 3/100 | 80/100 | 2/2
+#5 | mem0ai/mem0 | 43.4% | 10/100 | 62/100 | 2/2
+#6 | morluto/rea | 34.8% | 1/100 | 47/100 | 68/77
+#7 | mvanhorn/last30days-skill | 33.8% | 11/100 | 61/100 | 1/2
+#8 | ollama/ollama | 28.4% | 2/100 | 18/100 | 1/1
+#9 | AstrBotDevs/AstrBot | 25.8% | 1/100 | 9/100 | 64/68
+#10 | huggingface/transformers | 24.6% | 32/100 | 27/100 | 1/60
+#11 | OpenHands/OpenHands | 24.0% | 37/100 | 49/100 | 0/66
+#12 | Kong/kong | 22.5% | 0/100 | 5/100 | 5/5
+#13 | codecrafters-io/build-your-own-x | 17.8% | 19/100 | 24/100 | 0/1
+#14 | public-apis/public-apis | 15.3% | 15/100 | 18/100 | 0/1
+#15 | EbookFoundation/free-programming-books | 14.5% | 7/100 | 22/100 | 0/1
+#16 | openclaw/openclaw | 10.3% | 2/100 | 18/100 | 1/7
+#17 | nilbuild/developer-roadmap | 9.5% | 19/100 | 14/100 | 0/0
+#18 | usestrix/strix | 8.3% | 4/100 | 17/100 | 0/39
+#19 | jingyaogong/minimind | 8.2% | 2/100 | 14/100 | 0/2
+#20 | torvalds/linux | 7.1% | 8/100 | 0/0 | 0/0
+#21 | rasbt/LLMs-from-scratch | 6.3% | 0/100 | 5/100 | 0/0
+#22 | explosion/spaCy | 5.6% | 1/100 | 7/100 | 0/0
+#23 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#24 | freeCodeCamp/freeCodeCamp | 1.4% | 0/100 | 1/100 | 0/17
+
+Average AII: 24.0%
+Total events analyzed: 5038</description></item><item><title>AI Radar Report — 2026-11-25</title><link>https://aiintrusion.dpdns.org/2026-11-25/</link><guid>https://aiintrusion.dpdns.org/2026-11-25/</guid><pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-25
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 70.8% | 72/100 | 77/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 67.9% | 79/100 | 65/100 | 34/72
+#3 | thedotmack/claude-mem | 56.5% | 65/100 | 31/100 | 12/15
+#4 | f/prompts.chat | 48.3% | 4/100 | 80/100 | 1/1
+#5 | morluto/rea | 42.3% | 6/100 | 75/100 | 101/114
+#6 | mvanhorn/last30days-skill | 31.2% | 12/100 | 62/100 | 0/0
+#7 | mem0ai/mem0 | 30.0% | 10/100 | 62/100 | 0/0
+#8 | OpenHands/OpenHands | 28.4% | 39/100 | 61/100 | 1/41
+#9 | AstrBotDevs/AstrBot | 27.9% | 2/100 | 11/100 | 28/30
+#10 | Kong/kong | 22.4% | 0/100 | 5/100 | 5/5
+#11 | huggingface/transformers | 22.4% | 28/100 | 27/100 | 2/91
+#12 | ollama/ollama | 20.1% | 2/100 | 16/100 | 3/5
+#13 | public-apis/public-apis | 19.2% | 15/100 | 19/100 | 0/0
+#14 | EbookFoundation/free-programming-books | 18.7% | 9/100 | 22/100 | 0/0
+#15 | codecrafters-io/build-your-own-x | 18.1% | 19/100 | 25/100 | 0/1
+#16 | openclaw/openclaw | 16.3% | 1/100 | 18/100 | 4/10
+#17 | nilbuild/developer-roadmap | 10.5% | 19/100 | 18/100 | 0/0
+#18 | jingyaogong/minimind | 10.4% | 2/100 | 14/100 | 0/0
+#19 | usestrix/strix | 7.7% | 4/100 | 16/100 | 0/33
+#20 | torvalds/linux | 6.4% | 7/100 | 0/0 | 0/0
+#21 | rasbt/LLMs-from-scratch | 5.1% | 0/100 | 5/100 | 0/2
+#22 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 1.4% | 0/100 | 1/100 | 0/29
+
+Average AII: 25.4%
+Total events analyzed: 4827</description></item><item><title>AI Radar Report — 2026-11-24</title><link>https://aiintrusion.dpdns.org/2026-11-24/</link><guid>https://aiintrusion.dpdns.org/2026-11-24/</guid><pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-24
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 69.7% | 71/100 | 75/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 67.5% | 79/100 | 74/100 | 118/295
+#3 | thedotmack/claude-mem | 52.4% | 63/100 | 14/100 | 12/15
+#4 | f/prompts.chat | 48.3% | 4/100 | 80/100 | 2/2
+#5 | mem0ai/mem0 | 43.7% | 10/100 | 63/100 | 1/1
+#6 | morluto/rea | 41.3% | 9/100 | 57/100 | 259/268
+#7 | mvanhorn/last30days-skill | 39.5% | 32/100 | 56/100 | 0/0
+#8 | public-apis/public-apis | 37.3% | 15/100 | 24/100 | 2/2
+#9 | AstrBotDevs/AstrBot | 28.7% | 3/100 | 11/100 | 52/56
+#10 | OpenHands/OpenHands | 26.4% | 42/100 | 55/100 | 3/98
+#11 | codecrafters-io/build-your-own-x | 22.7% | 19/100 | 25/100 | 0/0
+#12 | Kong/kong | 22.4% | 0/100 | 5/100 | 8/8
+#13 | huggingface/transformers | 20.3% | 24/100 | 26/100 | 2/87
+#14 | openclaw/openclaw | 14.1% | 1/100 | 12/100 | 5/13
+#15 | EbookFoundation/free-programming-books | 13.8% | 9/100 | 24/100 | 0/2
+#16 | jingyaogong/minimind | 10.5% | 2/100 | 14/100 | 0/0
+#17 | torvalds/linux | 10.4% | 11/100 | 0/0 | 0/0
+#18 | nilbuild/developer-roadmap | 10.0% | 20/100 | 20/100 | 0/0
+#19 | usestrix/strix | 8.0% | 4/100 | 15/100 | 1/29
+#20 | ollama/ollama | 7.3% | 2/100 | 14/100 | 0/2
+#21 | rasbt/LLMs-from-scratch | 5.0% | 0/100 | 5/100 | 0/1
+#22 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 1.4% | 0/100 | 1/100 | 0/27
+
+Average AII: 26.2%
+Total events analyzed: 5284</description></item><item><title>AI Radar Report — 2026-11-23</title><link>https://aiintrusion.dpdns.org/2026-11-23/</link><guid>https://aiintrusion.dpdns.org/2026-11-23/</guid><pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-23
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 69.7% | 71/100 | 75/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 63.5% | 79/100 | 71/100 | 69/214
+#3 | thedotmack/claude-mem | 48.8% | 68/100 | 24/100 | 1/2
+#4 | mvanhorn/last30days-skill | 36.2% | 43/100 | 56/100 | 1/8
+#5 | f/prompts.chat | 36.1% | 2/100 | 80/100 | 0/0
+#6 | mem0ai/mem0 | 34.0% | 10/100 | 63/100 | 2/4
+#7 | morluto/rea | 29.4% | 0/100 | 31/100 | 211/215
+#8 | public-apis/public-apis | 28.8% | 15/100 | 28/100 | 1/2
+#9 | AstrBotDevs/AstrBot | 27.7% | 3/100 | 11/100 | 40/47
+#10 | codecrafters-io/build-your-own-x | 22.7% | 19/100 | 25/100 | 0/0
+#11 | Kong/kong | 22.4% | 0/100 | 5/100 | 5/5
+#12 | OpenHands/OpenHands | 21.1% | 32/100 | 50/100 | 0/29
+#13 | huggingface/transformers | 18.3% | 20/100 | 27/100 | 1/45
+#14 | EbookFoundation/free-programming-books | 17.0% | 9/100 | 23/100 | 0/0
+#15 | nilbuild/developer-roadmap | 11.1% | 20/100 | 19/100 | 0/0
+#16 | openclaw/openclaw | 10.7% | 3/100 | 14/100 | 0/5
+#17 | torvalds/linux | 10.6% | 13/100 | 0/0 | 0/0
+#18 | usestrix/strix | 8.8% | 4/100 | 16/100 | 1/13
+#19 | jingyaogong/minimind | 8.4% | 2/100 | 14/100 | 0/2
+#20 | ollama/ollama | 6.7% | 2/100 | 12/100 | 0/4
+#21 | rasbt/LLMs-from-scratch | 6.3% | 0/100 | 5/100 | 0/0
+#22 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 1.3% | 0/100 | 1/100 | 0/2
+
+Average AII: 23.6%
+Total events analyzed: 4975</description></item><item><title>AI Radar Report — 2026-11-22</title><link>https://aiintrusion.dpdns.org/2026-11-22/</link><guid>https://aiintrusion.dpdns.org/2026-11-22/</guid><pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-22
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 69.7% | 71/100 | 75/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 63.0% | 79/100 | 71/100 | 83/202
+#3 | thedotmack/claude-mem | 53.7% | 65/100 | 22/100 | 6/7
+#4 | morluto/rea | 35.4% | 6/100 | 46/100 | 143/162
+#5 | f/prompts.chat | 34.6% | 2/100 | 80/100 | 0/0
+#6 | mem0ai/mem0 | 30.0% | 10/100 | 62/100 | 0/0
+#7 | AstrBotDevs/AstrBot | 29.4% | 3/100 | 11/100 | 28/29
+#8 | public-apis/public-apis | 24.6% | 18/100 | 24/100 | 0/0
+#9 | codecrafters-io/build-your-own-x | 22.8% | 19/100 | 25/100 | 0/0
+#10 | Kong/kong | 22.4% | 0/100 | 5/100 | 5/5
+#11 | openclaw/openclaw | 19.6% | 0/100 | 14/100 | 2/3
+#12 | ollama/ollama | 19.5% | 2/100 | 10/100 | 2/3
+#13 | EbookFoundation/free-programming-books | 17.2% | 9/100 | 23/100 | 1/5
+#14 | huggingface/transformers | 17.0% | 18/100 | 22/100 | 1/12
+#15 | OpenHands/OpenHands | 16.9% | 32/100 | 35/100 | 0/24
+#16 | explosion/spaCy | 14.3% | 1/100 | 7/100 | 1/2
+#17 | nilbuild/developer-roadmap | 11.7% | 21/100 | 19/100 | 0/0
+#18 | torvalds/linux | 10.6% | 13/100 | 0/0 | 0/0
+#19 | jingyaogong/minimind | 10.5% | 2/100 | 14/100 | 0/0
+#20 | usestrix/strix | 7.1% | 4/100 | 15/100 | 0/4
+#21 | rasbt/LLMs-from-scratch | 5.0% | 0/100 | 5/100 | 0/1
+#22 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 1.3% | 0/100 | 1/100 | 0/1
+
+Average AII: 23.4%
+Total events analyzed: 4838</description></item><item><title>AI Radar Report — 2026-11-21</title><link>https://aiintrusion.dpdns.org/2026-11-21/</link><guid>https://aiintrusion.dpdns.org/2026-11-21/</guid><pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-21
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 69.7% | 71/100 | 75/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 57.9% | 79/100 | 59/100 | 115/250
+#3 | thedotmack/claude-mem | 52.0% | 59/100 | 23/100 | 1/1
+#4 | f/prompts.chat | 46.7% | 0/100 | 80/100 | 1/1
+#5 | morluto/rea | 34.2% | 1/100 | 44/100 | 80/88
+#6 | mem0ai/mem0 | 33.4% | 10/100 | 61/100 | 1/2
+#7 | openclaw/openclaw | 28.7% | 1/100 | 20/100 | 4/4
+#8 | AstrBotDevs/AstrBot | 28.6% | 3/100 | 14/100 | 34/37
+#9 | codecrafters-io/build-your-own-x | 22.8% | 19/100 | 25/100 | 0/0
+#10 | Kong/kong | 22.4% | 0/100 | 5/100 | 6/6
+#11 | public-apis/public-apis | 18.6% | 18/100 | 21/100 | 0/1
+#12 | OpenHands/OpenHands | 18.2% | 31/100 | 43/100 | 0/78
+#13 | EbookFoundation/free-programming-books | 17.3% | 10/100 | 24/100 | 0/0
+#14 | huggingface/transformers | 15.8% | 18/100 | 22/100 | 1/61
+#15 | jingyaogong/minimind | 13.0% | 2/100 | 29/100 | 0/0
+#16 | torvalds/linux | 12.5% | 17/100 | 0/0 | 0/0
+#17 | nilbuild/developer-roadmap | 11.6% | 21/100 | 19/100 | 0/0
+#18 | usestrix/strix | 9.1% | 4/100 | 15/100 | 0/0
+#19 | ollama/ollama | 7.5% | 2/100 | 14/100 | 0/3
+#20 | rasbt/LLMs-from-scratch | 5.1% | 0/100 | 5/100 | 0/1
+#21 | nautechsystems/nautilus_trader | 3.9% | 0/100 | 1/100 | 1/14
+#22 | freeCodeCamp/freeCodeCamp | 2.8% | 0/100 | 1/100 | 1/10
+#23 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+
+Average AII: 23.2%
+Total events analyzed: 4935</description></item><item><title>AI Radar Report — 2026-11-20</title><link>https://aiintrusion.dpdns.org/2026-11-20/</link><guid>https://aiintrusion.dpdns.org/2026-11-20/</guid><pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-20
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 69.7% | 71/100 | 75/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 63.3% | 81/100 | 70/100 | 120/261
+#3 | morluto/rea | 46.9% | 9/100 | 72/100 | 89/91
+#4 | f/prompts.chat | 46.6% | 0/100 | 80/100 | 1/1
+#5 | thedotmack/claude-mem | 33.9% | 52/100 | 18/100 | 1/4
+#6 | mem0ai/mem0 | 29.1% | 10/100 | 59/100 | 0/0
+#7 | AstrBotDevs/AstrBot | 28.1% | 3/100 | 12/100 | 54/59
+#8 | public-apis/public-apis | 27.5% | 19/100 | 32/100 | 0/0
+#9 | codecrafters-io/build-your-own-x | 22.9% | 19/100 | 25/100 | 0/0
+#10 | Kong/kong | 22.6% | 0/100 | 5/100 | 11/11
+#11 | OpenHands/OpenHands | 21.1% | 28/100 | 52/100 | 4/72
+#12 | EbookFoundation/free-programming-books | 17.1% | 10/100 | 24/100 | 0/0
+#13 | huggingface/transformers | 16.3% | 23/100 | 17/100 | 0/76
+#14 | torvalds/linux | 16.3% | 22/100 | 0/0 | 0/0
+#15 | nilbuild/developer-roadmap | 11.9% | 21/100 | 19/100 | 0/0
+#16 | Lightning-AI/pytorch-lightning | 9.1% | 7/100 | 11/100 | 1/11
+#17 | ollama/ollama | 7.3% | 2/100 | 13/100 | 0/3
+#18 | jingyaogong/minimind | 7.3% | 2/100 | 15/100 | 0/1
+#19 | usestrix/strix | 7.2% | 4/100 | 15/100 | 0/21
+#20 | openclaw/openclaw | 5.2% | 0/100 | 6/100 | 0/0
+#21 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#22 | nautechsystems/nautilus_trader | 2.7% | 0/100 | 2/100 | 0/18
+#23 | freeCodeCamp/freeCodeCamp | 1.4% | 0/100 | 1/100 | 0/21
+
+Average AII: 22.4%
+Total events analyzed: 5028</description></item><item><title>AI Radar Report — 2026-11-19</title><link>https://aiintrusion.dpdns.org/2026-11-19/</link><guid>https://aiintrusion.dpdns.org/2026-11-19/</guid><pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-19
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 68.2% | 70/100 | 72/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 55.1% | 78/100 | 62/100 | 99/257
+#3 | morluto/rea | 50.2% | 7/100 | 93/100 | 44/48
+#4 | f/prompts.chat | 47.4% | 0/100 | 80/100 | 3/3
+#5 | thedotmack/claude-mem | 44.7% | 45/100 | 20/100 | 18/19
+#6 | public-apis/public-apis | 40.8% | 19/100 | 29/100 | 1/1
+#7 | EbookFoundation/free-programming-books | 33.6% | 10/100 | 24/100 | 1/1
+#8 | AstrBotDevs/AstrBot | 31.1% | 3/100 | 27/100 | 53/62
+#9 | openclaw/openclaw | 26.4% | 1/100 | 7/100 | 2/2
+#10 | codecrafters-io/build-your-own-x | 25.8% | 18/100 | 25/100 | 2/5
+#11 | mem0ai/mem0 | 23.3% | 10/100 | 59/100 | 0/1
+#12 | Kong/kong | 22.9% | 0/100 | 6/100 | 3/3
+#13 | huggingface/transformers | 20.3% | 21/100 | 31/100 | 1/82
+#14 | OpenHands/OpenHands | 18.9% | 26/100 | 52/100 | 5/80
+#15 | nautechsystems/nautilus_trader | 13.1% | 1/100 | 2/100 | 1/2
+#16 | nilbuild/developer-roadmap | 12.7% | 24/100 | 21/100 | 0/0
+#17 | jingyaogong/minimind | 9.1% | 2/100 | 15/100 | 0/0
+#18 | usestrix/strix | 8.8% | 4/100 | 19/100 | 1/37
+#19 | ollama/ollama | 8.6% | 2/100 | 12/100 | 0/0
+#20 | rasbt/LLMs-from-scratch | 6.4% | 0/100 | 5/100 | 0/0
+#21 | torvalds/linux | 4.1% | 5/100 | 0/0 | 0/0
+#22 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 2.2% | 0/100 | 1/100 | 1/26
+
+Average AII: 25.1%
+Total events analyzed: 5007</description></item><item><title>AI Radar Report — 2026-11-18</title><link>https://aiintrusion.dpdns.org/2026-11-18/</link><guid>https://aiintrusion.dpdns.org/2026-11-18/</guid><pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-18
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | mattpocock/skills | 68.2% | 70/100 | 72/100 | 0/0
+#2 | Significant-Gravitas/AutoGPT | 61.0% | 78/100 | 62/100 | 157/383
+#3 | morluto/rea | 49.4% | 3/100 | 97/100 | 91/100
+#4 | f/prompts.chat | 47.2% | 0/100 | 79/100 | 1/1
+#5 | thedotmack/claude-mem | 45.1% | 46/100 | 25/100 | 22/24
+#6 | AstrBotDevs/AstrBot | 31.7% | 3/100 | 23/100 | 47/49
+#7 | hacksider/Deep-Live-Cam | 31.3% | 13/100 | 10/100 | 4/4
+#8 | mem0ai/mem0 | 27.5% | 10/100 | 55/100 | 0/0
+#9 | openclaw/openclaw | 26.2% | 12/100 | 4/100 | 3/4
+#10 | Kong/kong | 22.8% | 0/100 | 6/100 | 3/3
+#11 | huggingface/transformers | 20.7% | 18/100 | 40/100 | 0/85
+#12 | ollama/ollama | 20.0% | 2/100 | 12/100 | 2/3
+#13 | public-apis/public-apis | 18.1% | 16/100 | 23/100 | 0/1
+#14 | EbookFoundation/free-programming-books | 17.1% | 10/100 | 24/100 | 0/0
+#15 | codecrafters-io/build-your-own-x | 15.4% | 6/100 | 19/100 | 2/9
+#16 | OpenHands/OpenHands | 14.6% | 24/100 | 36/100 | 0/70
+#17 | nilbuild/developer-roadmap | 12.4% | 24/100 | 21/100 | 0/0
+#18 | usestrix/strix | 6.8% | 1/100 | 17/100 | 0/1
+#19 | rasbt/LLMs-from-scratch | 6.4% | 0/100 | 5/100 | 0/0
+#20 | torvalds/linux | 6.2% | 8/100 | 0/0 | 0/0
+#21 | nautechsystems/nautilus_trader | 4.8% | 1/100 | 2/100 | 1/12
+#22 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 1.0% | 0/100 | 0/100 | 0/13
+
+Average AII: 24.2%
+Total events analyzed: 5140</description></item><item><title>AI Radar Report — 2026-11-17</title><link>https://aiintrusion.dpdns.org/2026-11-17/</link><guid>https://aiintrusion.dpdns.org/2026-11-17/</guid><pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-17
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | Significant-Gravitas/AutoGPT | 49.4% | 78/100 | 43/100 | 89/215
+#2 | f/prompts.chat | 46.8% | 0/100 | 79/100 | 1/1
+#3 | morluto/rea | 45.4% | 0/100 | 90/100 | 186/197
+#4 | thedotmack/claude-mem | 41.7% | 37/100 | 21/100 | 3/4
+#5 | mem0ai/mem0 | 41.7% | 10/100 | 57/100 | 2/2
+#6 | hacksider/Deep-Live-Cam | 31.3% | 13/100 | 10/100 | 4/4
+#7 | openclaw/openclaw | 30.2% | 3/100 | 20/100 | 9/9
+#8 | AstrBotDevs/AstrBot | 26.7% | 3/100 | 6/100 | 53/57
+#9 | public-apis/public-apis | 22.5% | 16/100 | 24/100 | 0/0
+#10 | huggingface/transformers | 20.2% | 22/100 | 31/100 | 2/111
+#11 | Kong/kong | 17.9% | 0/100 | 6/100 | 3/4
+#12 | EbookFoundation/free-programming-books | 16.9% | 10/100 | 25/100 | 0/0
+#13 | OpenHands/OpenHands | 16.6% | 24/100 | 45/100 | 4/134
+#14 | ollama/ollama | 12.1% | 2/100 | 13/100 | 1/4
+#15 | codecrafters-io/build-your-own-x | 12.0% | 0/100 | 27/100 | 0/0
+#16 | nilbuild/developer-roadmap | 11.2% | 22/100 | 21/100 | 0/0
+#17 | usestrix/strix | 6.9% | 1/100 | 17/100 | 0/11
+#18 | jwasham/coding-interview-university | 6.4% | 1/100 | 11/100 | 0/0
+#19 | rasbt/LLMs-from-scratch | 6.4% | 0/100 | 5/100 | 0/0
+#20 | torvalds/linux | 6.2% | 8/100 | 0/0 | 0/0
+#21 | nautechsystems/nautilus_trader | 3.4% | 2/100 | 2/100 | 0/9
+#22 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 1.1% | 0/100 | 0/100 | 0/11
+
+Average AII: 20.7%
+Total events analyzed: 5151</description></item><item><title>AI Radar Report — 2026-11-16</title><link>https://aiintrusion.dpdns.org/2026-11-16/</link><guid>https://aiintrusion.dpdns.org/2026-11-16/</guid><pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-16
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | Significant-Gravitas/AutoGPT | 51.9% | 78/100 | 50/100 | 22/56
+#2 | f/prompts.chat | 49.0% | 4/100 | 79/100 | 1/1
+#3 | morluto/rea | 44.8% | 0/100 | 97/100 | 42/54
+#4 | mem0ai/mem0 | 41.9% | 10/100 | 59/100 | 1/1
+#5 | thedotmack/claude-mem | 38.2% | 34/100 | 7/100 | 10/12
+#6 | hacksider/Deep-Live-Cam | 31.3% | 13/100 | 10/100 | 3/3
+#7 | AstrBotDevs/AstrBot | 26.2% | 3/100 | 10/100 | 26/30
+#8 | ollama/ollama | 25.3% | 1/100 | 9/100 | 2/2
+#9 | harvard-edge/cs249r_book | 23.8% | 12/100 | 51/100 | 0/0
+#10 | public-apis/public-apis | 21.7% | 16/100 | 20/100 | 0/0
+#11 | OpenHands/OpenHands | 19.4% | 21/100 | 51/100 | 2/100
+#12 | huggingface/transformers | 19.3% | 25/100 | 22/100 | 1/30
+#13 | EbookFoundation/free-programming-books | 17.3% | 10/100 | 26/100 | 0/0
+#14 | nilbuild/developer-roadmap | 15.3% | 17/100 | 16/100 | 1/1
+#15 | codecrafters-io/build-your-own-x | 11.7% | 0/100 | 26/100 | 0/0
+#16 | openclaw/openclaw | 10.6% | 0/100 | 9/100 | 3/13
+#17 | usestrix/strix | 6.6% | 1/100 | 17/100 | 0/2
+#18 | jwasham/coding-interview-university | 6.4% | 1/100 | 11/100 | 0/0
+#19 | rasbt/LLMs-from-scratch | 6.4% | 0/100 | 5/100 | 0/0
+#20 | torvalds/linux | 6.2% | 8/100 | 0/0 | 0/0
+#21 | nautechsystems/nautilus_trader | 4.1% | 3/100 | 2/100 | 0/6
+#22 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 1.2% | 0/100 | 0/100 | 0/2
+
+Average AII: 20.9%
+Total events analyzed: 4691</description></item><item><title>AI Radar Report — 2026-11-15</title><link>https://aiintrusion.dpdns.org/2026-11-15/</link><guid>https://aiintrusion.dpdns.org/2026-11-15/</guid><pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-15
+Repos analyzed: 24
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | Significant-Gravitas/AutoGPT | 53.3% | 80/100 | 48/100 | 68/138
+#2 | f/prompts.chat | 50.4% | 7/100 | 79/100 | 1/1
+#3 | morluto/rea | 49.4% | 0/100 | 99/100 | 81/83
+#4 | thedotmack/claude-mem | 41.0% | 42/100 | 17/100 | 4/6
+#5 | The-Art-of-Hacking/h4cker | 36.5% | 20/100 | 56/100 | 4/10
+#6 | hacksider/Deep-Live-Cam | 31.3% | 13/100 | 10/100 | 2/2
+#7 | openclaw/openclaw | 29.9% | 1/100 | 24/100 | 6/6
+#8 | AstrBotDevs/AstrBot | 28.8% | 3/100 | 15/100 | 50/52
+#9 | mem0ai/mem0 | 27.9% | 10/100 | 57/100 | 0/0
+#10 | harvard-edge/cs249r_book | 23.8% | 12/100 | 51/100 | 0/0
+#11 | huggingface/transformers | 23.5% | 26/100 | 29/100 | 1/21
+#12 | ollama/ollama | 19.9% | 1/100 | 8/100 | 3/4
+#13 | OpenHands/OpenHands | 18.1% | 20/100 | 47/100 | 3/39
+#14 | public-apis/public-apis | 15.0% | 12/100 | 20/100 | 0/1
+#15 | EbookFoundation/free-programming-books | 14.9% | 10/100 | 17/100 | 0/0
+#16 | codecrafters-io/build-your-own-x | 11.7% | 0/100 | 26/100 | 0/0
+#17 | nilbuild/developer-roadmap | 8.2% | 18/100 | 17/100 | 0/0
+#18 | nautechsystems/nautilus_trader | 8.0% | 4/100 | 2/100 | 1/6
+#19 | torvalds/linux | 7.9% | 10/100 | 0/0 | 0/0
+#20 | usestrix/strix | 6.7% | 1/100 | 18/100 | 0/2
+#21 | jwasham/coding-interview-university | 6.4% | 1/100 | 11/100 | 0/0
+#22 | rasbt/LLMs-from-scratch | 6.4% | 0/100 | 5/100 | 0/0
+#23 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#24 | freeCodeCamp/freeCodeCamp | 1.2% | 0/100 | 0/100 | 0/1
+
+Average AII: 21.8%
+Total events analyzed: 4950</description></item><item><title>AI Radar Report — 2026-11-14</title><link>https://aiintrusion.dpdns.org/2026-11-14/</link><guid>https://aiintrusion.dpdns.org/2026-11-14/</guid><pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-14
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | Significant-Gravitas/AutoGPT | 61.9% | 80/100 | 62/100 | 89/201
+#2 | morluto/rea | 54.0% | 15/100 | 96/100 | 107/120
+#3 | f/prompts.chat | 50.4% | 11/100 | 79/100 | 9/10
+#4 | thedotmack/claude-mem | 43.4% | 42/100 | 15/100 | 7/9
+#5 | public-apis/public-apis | 40.8% | 12/100 | 41/100 | 1/1
+#6 | hacksider/Deep-Live-Cam | 31.3% | 13/100 | 10/100 | 2/2
+#7 | AstrBotDevs/AstrBot | 30.9% | 3/100 | 22/100 | 25/25
+#8 | mem0ai/mem0 | 29.3% | 10/100 | 61/100 | 0/0
+#9 | openclaw/openclaw | 25.9% | 6/100 | 8/100 | 4/5
+#10 | huggingface/transformers | 23.6% | 26/100 | 31/100 | 1/57
+#11 | OpenHands/OpenHands | 18.0% | 19/100 | 53/100 | 1/95
+#12 | harvard-edge/cs249r_book | 15.3% | 4/100 | 50/100 | 0/1
+#13 | EbookFoundation/free-programming-books | 12.4% | 10/100 | 19/100 | 0/1
+#14 | codecrafters-io/build-your-own-x | 11.7% | 0/100 | 26/100 | 0/0
+#15 | nilbuild/developer-roadmap | 8.2% | 18/100 | 17/100 | 0/0
+#16 | torvalds/linux | 8.2% | 10/100 | 0/0 | 0/0
+#17 | usestrix/strix | 7.2% | 1/100 | 20/100 | 0/4
+#18 | jwasham/coding-interview-university | 6.4% | 1/100 | 11/100 | 0/0
+#19 | rasbt/LLMs-from-scratch | 6.3% | 0/100 | 5/100 | 0/0
+#20 | ollama/ollama | 5.2% | 1/100 | 10/100 | 0/2
+#21 | nautechsystems/nautilus_trader | 4.5% | 4/100 | 1/100 | 0/2
+#22 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 1.2% | 0/100 | 0/100 | 0/35
+
+Average AII: 21.7%
+Total events analyzed: 4948</description></item><item><title>AI Radar Report — 2026-11-13</title><link>https://aiintrusion.dpdns.org/2026-11-13/</link><guid>https://aiintrusion.dpdns.org/2026-11-13/</guid><pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate><description>📊 GitHub AI Radar — 2026-11-13
+Repos analyzed: 23
+
+Rank | Repository | AII | Commit AI | PR AI | Review AI
+-----|-----------|-----|-----------|-------|----------
+#1 | Significant-Gravitas/AutoGPT | 63.5% | 80/100 | 62/100 | 162/271
+#2 | f/prompts.chat | 52.2% | 11/100 | 79/100 | 1/1
+#3 | morluto/rea | 47.0% | 6/100 | 84/100 | 174/185
+#4 | mem0ai/mem0 | 43.0% | 10/100 | 62/100 | 1/1
+#5 | thedotmack/claude-mem | 40.7% | 42/100 | 18/100 | 7/12
+#6 | The-Art-of-Hacking/h4cker | 35.3% | 20/100 | 56/100 | 1/3
+#7 | hacksider/Deep-Live-Cam | 31.3% | 13/100 | 10/100 | 3/3
+#8 | AstrBotDevs/AstrBot | 30.3% | 3/100 | 24/100 | 12/13
+#9 | huggingface/transformers | 24.5% | 29/100 | 30/100 | 2/76
+#10 | public-apis/public-apis | 23.9% | 14/100 | 32/100 | 0/0
+#11 | openclaw/openclaw | 23.7% | 1/100 | 9/100 | 5/6
+#12 | ollama/ollama | 19.9% | 1/100 | 9/100 | 3/4
+#13 | OpenHands/OpenHands | 19.4% | 21/100 | 55/100 | 0/81
+#14 | EbookFoundation/free-programming-books | 12.2% | 10/100 | 18/100 | 0/1
+#15 | usestrix/strix | 11.9% | 0/100 | 22/100 | 1/4
+#16 | nautechsystems/nautilus_trader | 10.0% | 5/100 | 1/100 | 1/4
+#17 | codecrafters-io/build-your-own-x | 9.3% | 0/100 | 26/100 | 0/2
+#18 | nilbuild/developer-roadmap | 8.1% | 18/100 | 17/100 | 0/0
+#19 | jwasham/coding-interview-university | 6.4% | 1/100 | 11/100 | 0/0
+#20 | rasbt/LLMs-from-scratch | 6.3% | 0/100 | 5/100 | 0/0
+#21 | torvalds/linux | 4.9% | 7/100 | 0/0 | 0/0
+#22 | moeyui1/github-ai-detector | 2.7% | 1/62 | 0/16 | 0/0
+#23 | freeCodeCamp/freeCodeCamp | 0.8% | 0/100 | 0/100 | 0/16
+
+Average AII: 22.9%
+Total events analyzed: 5061</description></item></channel></rss>
